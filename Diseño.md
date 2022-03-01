@@ -9,6 +9,9 @@ En el backend:
 * Los resultados enviados al solicitar el listado de artículos se envía paginado para disminuir la cantidad de datos que se envían al cliente y el tiempo de espera del mismo.
 * Se han creado _Requests_ específicas para determinadas solicitudes que así lo han requerido como el endpoint de Crear Artículo a fin de validar los datos que recibe el sistema como entrada antes de procesarlos en la base de datos. Esta forma de validar los datos es más transparente y deja el controlador más limpio.
 
+Para probar el backend se ha utilizado como herramienta _Postman_ pues permite tanto probar cada uno de los endpoints como generar una documentación de cada endpoint de la API. Esta documentación puede consultarse en el siguiente enlace:
+[https://documenter.getpostman.com/view/16505736/UVksKZBb](https://documenter.getpostman.com/view/16505736/UVksKZBb)
+
 En el frontend: 
 *  Se ha estructurado la aplicación en las siguientes subcarpetas a fin de mejorar la organización del proyecto:
    * Core: Integra las funcionalidades principales y comunes de la aplicación. Aquí se encuentra todo código que es general y común a toda la 
