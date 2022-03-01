@@ -1,6 +1,6 @@
 El proyecto se ha llevado a cabo haciendo uso de Laravel 9 en el backend y Angular 13 para el frontend.
 
-# Backend:
+# Backend
 * Para la autenticación mediante token se ha empleado el paquete _laravel/sanctum_ por tener soporte oficial del propio framework y adaptarse al tipo de proyecto que se ha realizado. Permita una instalación y uso casi transparente dentro del propio framework, que para los requisitos que la prueba solicitaba generaba muy buenos resultados. Además, el propio paquete permite gestión de permisos por token, revocar uno o todos los token de un usuario determinado... esto es un punto a favor dado que facilitaría la escalabilidad del proyecto en caso de que fuese real y los requisitos del proyecto se viesen cambiados en el futuro.
 * Para la gestión de cron jobs dentro de Laravel se han utilizado las herramientas de consola _(app/Console)_ que el propio framework pone a disposición. Para mejorar la legibilidad del archivo _Kernel.php_ que es donde se programan las tareas del cron, se ha realizado un Closure. En el _Schedule_ se han programado dos tiempos excluyentes, una para cuando el sistema está en producción, donde la tarea se ejecutaría cada día a las 05:00, y otra para cuando el sistema está en desarrollo que se ejecutaría cada minuto y facilita el análisis de esta funcionalidad.
 * Se han definido las rutas pertinentes.
