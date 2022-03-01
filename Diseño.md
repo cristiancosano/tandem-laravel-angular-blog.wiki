@@ -12,7 +12,7 @@ El proyecto se ha llevado a cabo haciendo uso de Laravel 9 en el backend y Angul
 Para probar el backend se ha utilizado como herramienta _Postman_ pues permite tanto probar cada uno de los endpoints como generar una documentación de cada endpoint de la API. Esta documentación puede consultarse en el siguiente enlace:
 [https://documenter.getpostman.com/view/16505736/UVksKZBb](https://documenter.getpostman.com/view/16505736/UVksKZBb)
 
-#Frontend 
+# Frontend 
 *  Se ha estructurado la aplicación en las siguientes subcarpetas a fin de mejorar la organización del proyecto:
    * Core: Integra las funcionalidades principales y comunes de la aplicación. Aquí se encuentra todo código que es general y común a toda la 
      aplicación. Nos encontramos _services_ como el de Token, que se encarga de obtener el token al autenticarse, comprobar si un usuario está 
