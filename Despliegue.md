@@ -10,7 +10,7 @@
 
 > composer install
 
-> php artisan migrate:rollbak (solo si se quieren borrar los datos existentes de la base de datos)
+> php artisan migrate:rollback (solo si se quieren borrar los datos existentes de la base de datos)
 
 > php artisan migrate (solo si se quieren borrar los datos existentes de la base de datos)
 
