@@ -23,7 +23,9 @@
 * Angular: 
 
 > cd angular
+
 > npm install
+
 > ng run dev
 
 Si por algun motivo el puerto del servidor php ha cambiado (ya esté en uso por otra aplicación) tendríamos que actualizarlo en angular en la carpeta src/environments/environment.apiHost.
